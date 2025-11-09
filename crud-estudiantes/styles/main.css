@@ -1,0 +1,59 @@
+/* ------------------------------------ */
+/* ESTILOS GENERALES Y PERSONALIZACIÓN    */
+/* ------------------------------------ */
+
+/* Esto asegura que el body ocupe toda la altura de la ventana si es necesario */
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Estilo para el título principal fuera del card */
+h1 {
+    font-weight: 300; /* Fuente más ligera para el título principal */
+    color: #343a40; /* Un gris oscuro similar al de Bootstrap */
+}
+
+
+/* ------------------------------------ */
+/* PERSONALIZACIÓN DEL FORMULARIO       */
+/* ------------------------------------ */
+
+/* Ajustes en el contenedor del formulario dentro de la tarjeta */
+#formEstudiante {
+    padding: 10px 0; /* Espacio interior en la parte superior/inferior del formulario */
+}
+
+/* Estilo para las etiquetas (labels) */
+.form-label {
+    font-weight: 600;
+    color: #495057; /* Gris un poco más oscuro para las etiquetas */
+}
+
+/* Dar un efecto sutil al botón de 'Guardar' cuando está enfocado (focus) */
+.btn-success:focus, .btn-secondary:focus {
+    box-shadow: 0 0 0 0.25rem rgba(130, 138, 145, 0.5); /* Sombra personalizada al enfocar */
+}
+
+
+/* ------------------------------------ */
+/* PERSONALIZACIÓN DE LA TABLA          */
+/* ------------------------------------ */
+
+/* Asegurarse de que el contenedor de la tabla tenga algo de padding si es necesario */
+.card-body table {
+    margin-top: 0; /* Quita el margen que Bootstrap podría añadir por defecto a la tabla */
+}
+
+/* Hacer que el texto de las celdas de datos no sea demasiado grande */
+#tablaEstudiantes td {
+    font-size: 0.95rem;
+}
+
+/* Estilos para los botones de 'Acciones' dentro de la tabla */
+#tablaEstudiantes .btn {
+    margin-right: 5px; /* Espacio entre los botones de Editar y Eliminar */
+    padding: 0.25rem 0.5rem; /* Padding pequeño para botones en tabla */
+    font-size: 0.75rem; /* Letra pequeña para botones en tabla */
+}
